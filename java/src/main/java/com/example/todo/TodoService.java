@@ -68,7 +68,7 @@ public class TodoService {
     }
 
     public boolean hasItem(String title) {
-        Iterator it = items.iterator();
+        Iterator<TodoItem> it = items.iterator();
         while (it.hasNext()) {
             TodoItem todo = (TodoItem) it.next();
             if (todo.getTitle() == title) {
