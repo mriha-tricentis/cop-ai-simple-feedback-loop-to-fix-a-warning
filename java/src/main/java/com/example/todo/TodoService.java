@@ -29,7 +29,7 @@ public class TodoService {
 
     public void completeItem(int index) {
         if (index >= 0 && index < items.size()) {
-            TodoItem item = (TodoItem) items.get(index);
+            TodoItem item = items.get(index);
             item.markComplete();
         }
     }
