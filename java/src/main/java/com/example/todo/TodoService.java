@@ -41,7 +41,7 @@ public class TodoService {
 
     public TodoItem getItem(int index, boolean returnCopy) {
         if (index >= 0 && index < items.size()) {
-            return (TodoItem) items.get(index);
+            return items.get(index);
         }
         return null;
     }
